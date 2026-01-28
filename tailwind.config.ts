@@ -52,6 +52,8 @@ export default {
         ivory: "hsl(var(--ivory))",
         oak: "hsl(var(--oak))",
         walnut: "hsl(var(--walnut))",
+        cream: "hsl(var(--cream))",
+        taupe: "hsl(var(--taupe))",
         sidebar: {
           DEFAULT: "hsl(var(--sidebar-background))",
           foreground: "hsl(var(--sidebar-foreground))",
