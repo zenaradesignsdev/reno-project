@@ -40,25 +40,25 @@ const Header = () => {
           <div className="hidden md:flex items-center gap-10">
             <button
               onClick={() => scrollToSection("work")}
-              className="text-label text-muted-foreground hover:text-foreground transition-colors duration-300"
+              className="text-label text-taupe hover:text-foreground transition-colors duration-300"
             >
               Work
             </button>
             <button
               onClick={() => scrollToSection("about")}
-              className="text-label text-muted-foreground hover:text-foreground transition-colors duration-300"
+              className="text-label text-taupe hover:text-foreground transition-colors duration-300"
             >
               About
             </button>
             <button
               onClick={() => scrollToSection("services")}
-              className="text-label text-muted-foreground hover:text-foreground transition-colors duration-300"
+              className="text-label text-taupe hover:text-foreground transition-colors duration-300"
             >
               Services
             </button>
             <button
               onClick={() => scrollToSection("contact")}
-              className="text-label text-muted-foreground hover:text-foreground transition-colors duration-300"
+              className="text-label text-taupe hover:text-foreground transition-colors duration-300"
             >
               Contact
             </button>

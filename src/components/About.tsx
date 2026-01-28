@@ -14,7 +14,7 @@ const About = () => {
             initial={{ opacity: 0 }}
             animate={isInView ? { opacity: 1 } : {}}
             transition={{ duration: 0.6 }}
-            className="text-label text-muted-foreground block mb-8"
+            className="text-label text-taupe block mb-8"
           >
             Philosophy
           </motion.span>
@@ -55,15 +55,15 @@ const About = () => {
             <div className="grid grid-cols-3 gap-8 text-center">
               <div>
                 <span className="heading-editorial text-3xl md:text-4xl text-foreground block mb-2">15+</span>
-                <span className="text-label text-muted-foreground">Years</span>
+                <span className="text-label text-taupe">Years</span>
               </div>
               <div>
                 <span className="heading-editorial text-3xl md:text-4xl text-foreground block mb-2">200+</span>
-                <span className="text-label text-muted-foreground">Projects</span>
+                <span className="text-label text-taupe">Projects</span>
               </div>
               <div>
                 <span className="heading-editorial text-3xl md:text-4xl text-foreground block mb-2">GTA</span>
-                <span className="text-label text-muted-foreground">Based</span>
+                <span className="text-label text-taupe">Based</span>
               </div>
             </div>
           </motion.div>

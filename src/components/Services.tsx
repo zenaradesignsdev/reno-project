@@ -32,7 +32,7 @@ const Services = () => {
             initial={{ opacity: 0 }}
             animate={isInView ? { opacity: 1 } : {}}
             transition={{ duration: 0.6 }}
-            className="text-label text-muted-foreground block mb-8"
+            className="text-label text-taupe block mb-8"
           >
             Services
           </motion.span>
@@ -55,7 +55,7 @@ const Services = () => {
                 transition={{ duration: 0.8, delay: 0.2 + index * 0.1 }}
                 className="group"
               >
-                <span className="text-label text-stone block mb-4">
+                <span className="text-label text-oak block mb-4">
                   0{index + 1}
                 </span>
                 <h3 className="heading-editorial text-2xl md:text-3xl text-foreground mb-4">

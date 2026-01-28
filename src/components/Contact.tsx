@@ -35,7 +35,7 @@ const Contact = () => {
               initial={{ opacity: 0 }}
               animate={isInView ? { opacity: 1 } : {}}
               transition={{ duration: 0.6 }}
-              className="text-label text-muted-foreground block mb-8"
+              className="text-label text-taupe block mb-8"
             >
               Contact
             </motion.span>
@@ -56,7 +56,7 @@ const Contact = () => {
               className="space-y-6"
             >
               <div>
-                <span className="text-label text-muted-foreground block mb-2">
+                <span className="text-label text-taupe block mb-2">
                   Phone
                 </span>
                 <a
@@ -68,7 +68,7 @@ const Contact = () => {
               </div>
 
               <div>
-                <span className="text-label text-muted-foreground block mb-2">
+                <span className="text-label text-taupe block mb-2">
                   Email
                 </span>
                 <a
@@ -96,7 +96,7 @@ const Contact = () => {
               <div>
                 <label
                   htmlFor="name"
-                  className="text-label text-muted-foreground block mb-3"
+                  className="text-label text-taupe block mb-3"
                 >
                   Name
                 </label>
@@ -114,7 +114,7 @@ const Contact = () => {
               <div>
                 <label
                   htmlFor="email"
-                  className="text-label text-muted-foreground block mb-3"
+                  className="text-label text-taupe block mb-3"
                 >
                   Email
                 </label>
@@ -132,7 +132,7 @@ const Contact = () => {
               <div>
                 <label
                   htmlFor="message"
-                  className="text-label text-muted-foreground block mb-3"
+                  className="text-label text-taupe block mb-3"
                 >
                   Tell us about your project
                 </label>

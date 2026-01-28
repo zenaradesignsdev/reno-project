@@ -6,97 +6,99 @@
 
 @layer base {
   :root {
-    /* Warm luxury palette */
-    --background: 40 20% 98%;
-    --foreground: 30 10% 15%;
+    /* Warm luxury palette - refined warm tones */
+    --background: 45 30% 96%;
+    --foreground: 25 15% 12%;
 
-    --card: 40 15% 96%;
-    --card-foreground: 30 10% 15%;
+    --card: 42 25% 94%;
+    --card-foreground: 25 15% 12%;
 
-    --popover: 40 20% 98%;
-    --popover-foreground: 30 10% 15%;
+    --popover: 45 30% 96%;
+    --popover-foreground: 25 15% 12%;
 
     /* Warm charcoal - sophisticated dark */
-    --primary: 30 8% 20%;
-    --primary-foreground: 40 20% 98%;
+    --primary: 25 12% 18%;
+    --primary-foreground: 45 30% 96%;
 
-    /* Stone - warm neutral */
-    --secondary: 35 12% 92%;
-    --secondary-foreground: 30 10% 25%;
+    /* Warm stone - natural undertone */
+    --secondary: 38 20% 90%;
+    --secondary-foreground: 25 12% 22%;
 
-    /* Soft ivory muted tones */
-    --muted: 38 15% 94%;
-    --muted-foreground: 30 8% 45%;
+    /* Creamy muted tones */
+    --muted: 40 18% 92%;
+    --muted-foreground: 25 10% 40%;
 
-    /* Warm accent - subtle gold undertone */
-    --accent: 35 25% 88%;
-    --accent-foreground: 30 10% 20%;
+    /* Warm oak accent */
+    --accent: 32 35% 82%;
+    --accent-foreground: 25 15% 15%;
 
     --destructive: 0 65% 50%;
     --destructive-foreground: 0 0% 100%;
 
-    /* Subtle warm borders */
-    --border: 35 15% 88%;
-    --input: 35 15% 88%;
-    --ring: 30 8% 30%;
+    /* Warm borders - visible but subtle */
+    --border: 35 20% 85%;
+    --input: 35 20% 85%;
+    --ring: 25 12% 25%;
 
     --radius: 0.25rem;
 
     /* Custom tokens for luxury feel */
-    --stone: 35 10% 70%;
-    --charcoal: 30 8% 22%;
-    --ivory: 40 25% 97%;
-    --oak: 30 35% 45%;
-    --walnut: 25 30% 25%;
+    --stone: 35 15% 65%;
+    --charcoal: 25 12% 20%;
+    --ivory: 45 35% 95%;
+    --oak: 32 40% 42%;
+    --walnut: 22 35% 22%;
+    --cream: 42 30% 93%;
+    --taupe: 30 12% 55%;
     
-    /* Sidebar (keeping for compatibility) */
-    --sidebar-background: 40 20% 98%;
-    --sidebar-foreground: 30 10% 25%;
-    --sidebar-primary: 30 8% 20%;
-    --sidebar-primary-foreground: 40 20% 98%;
-    --sidebar-accent: 35 12% 92%;
-    --sidebar-accent-foreground: 30 10% 20%;
-    --sidebar-border: 35 15% 88%;
-    --sidebar-ring: 30 8% 30%;
+    /* Sidebar */
+    --sidebar-background: 45 30% 96%;
+    --sidebar-foreground: 25 12% 25%;
+    --sidebar-primary: 25 12% 18%;
+    --sidebar-primary-foreground: 45 30% 96%;
+    --sidebar-accent: 38 20% 90%;
+    --sidebar-accent-foreground: 25 12% 20%;
+    --sidebar-border: 35 20% 85%;
+    --sidebar-ring: 25 12% 25%;
   }
 
   .dark {
-    --background: 30 10% 8%;
-    --foreground: 40 15% 92%;
+    --background: 25 15% 8%;
+    --foreground: 42 20% 92%;
 
-    --card: 30 10% 10%;
-    --card-foreground: 40 15% 92%;
+    --card: 25 12% 10%;
+    --card-foreground: 42 20% 92%;
 
-    --popover: 30 10% 8%;
-    --popover-foreground: 40 15% 92%;
+    --popover: 25 15% 8%;
+    --popover-foreground: 42 20% 92%;
 
-    --primary: 40 15% 92%;
-    --primary-foreground: 30 10% 8%;
+    --primary: 42 20% 92%;
+    --primary-foreground: 25 15% 8%;
 
-    --secondary: 30 8% 18%;
-    --secondary-foreground: 40 15% 88%;
+    --secondary: 25 10% 16%;
+    --secondary-foreground: 42 18% 88%;
 
-    --muted: 30 8% 16%;
-    --muted-foreground: 35 10% 60%;
+    --muted: 25 10% 14%;
+    --muted-foreground: 35 12% 58%;
 
-    --accent: 30 8% 18%;
-    --accent-foreground: 40 15% 92%;
+    --accent: 25 10% 16%;
+    --accent-foreground: 42 20% 92%;
 
     --destructive: 0 62.8% 30.6%;
-    --destructive-foreground: 40 15% 92%;
+    --destructive-foreground: 42 20% 92%;
 
-    --border: 30 8% 18%;
-    --input: 30 8% 18%;
-    --ring: 40 10% 70%;
+    --border: 25 10% 16%;
+    --input: 25 10% 16%;
+    --ring: 42 15% 65%;
     
-    --sidebar-background: 30 10% 8%;
-    --sidebar-foreground: 40 15% 88%;
-    --sidebar-primary: 40 15% 92%;
-    --sidebar-primary-foreground: 30 10% 8%;
-    --sidebar-accent: 30 8% 16%;
-    --sidebar-accent-foreground: 40 15% 88%;
-    --sidebar-border: 30 8% 18%;
-    --sidebar-ring: 40 10% 70%;
+    --sidebar-background: 25 15% 8%;
+    --sidebar-foreground: 42 18% 88%;
+    --sidebar-primary: 42 20% 92%;
+    --sidebar-primary-foreground: 25 15% 8%;
+    --sidebar-accent: 25 10% 14%;
+    --sidebar-accent-foreground: 42 18% 88%;
+    --sidebar-border: 25 10% 16%;
+    --sidebar-ring: 42 15% 65%;
   }
 }
 
@@ -167,6 +169,23 @@
 
   .image-reveal:hover img {
     @apply scale-105;
+  }
+
+  /* Section backgrounds with warmth */
+  .section-warm {
+    background: linear-gradient(
+      180deg,
+      hsl(45 30% 96%) 0%,
+      hsl(42 25% 94%) 100%
+    );
+  }
+
+  .section-stone {
+    background: linear-gradient(
+      180deg,
+      hsl(38 20% 90%) 0%,
+      hsl(40 18% 88%) 100%
+    );
   }
 }
 
