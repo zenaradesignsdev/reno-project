@@ -7,6 +7,9 @@ import project2 from "@/assets/project-2.png";
 import project3 from "@/assets/project-3.png";
 import project4 from "@/assets/project-4.png";
 import project5 from "@/assets/project-5.png";
+import serviceDriveway from "@/assets/service-driveway.png";
+import servicePool from "@/assets/service-pool.png";
+import serviceRoof from "@/assets/service-roof.png";
 
 const services = [
   {
@@ -40,7 +43,7 @@ const services = [
     title: "Outdoor Driveways",
     description: "Durable and beautiful driveway solutions using premium materials. From interlocking pavers to stamped concrete, we create entrances that make a statement.",
     category: "Exterior",
-    image: project4,
+    image: serviceDriveway,
     whatsIncluded: ["Material selection & consultation", "Site preparation & grading", "Base installation", "Paving or concrete work", "Drainage solutions", "Sealing & finishing"],
     typicalScope: "Complete driveway installation or renovation including base preparation, material installation, and proper drainage. May include walkway integration.",
     typicalTimeline: "2-4 weeks",
@@ -58,7 +61,7 @@ const services = [
     title: "Pools",
     description: "Luxury pool installations and renovations. From design to completion, we create stunning aquatic spaces that become the centerpiece of your backyard.",
     category: "Exterior",
-    image: project5,
+    image: servicePool,
     whatsIncluded: ["Pool design & planning", "Excavation & construction", "Pool equipment installation", "Decking & coping", "Landscaping integration", "Fencing & safety"],
     typicalScope: "Complete pool installation including excavation, pool structure, equipment, decking, and surrounding landscape integration. May include hot tub or water features.",
     typicalTimeline: "12-20 weeks",
@@ -76,7 +79,7 @@ const services = [
     title: "Roofs",
     description: "Expert roofing services using quality materials and proven techniques. We ensure your home is protected while maintaining its aesthetic appeal.",
     category: "Exterior",
-    image: project5,
+    image: serviceRoof,
     whatsIncluded: ["Roof inspection & assessment", "Material selection", "Old roof removal", "New roof installation", "Gutter & flashing work", "Cleanup & warranty"],
     typicalScope: "Complete roof replacement or major repair including removal of old materials, installation of new roofing system, and all associated flashing and gutter work.",
     typicalTimeline: "1-3 weeks",

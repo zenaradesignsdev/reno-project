@@ -3,20 +3,74 @@ import Hero from "@/components/home/Hero";
 import About from "@/components/about/About";
 import Services from "@/components/services/Services";
 import Contact from "@/components/contact/Contact";
-import { motion } from "framer-motion";
+import { motion, AnimatePresence } from "framer-motion";
 import { useInView } from "framer-motion";
-import { useRef } from "react";
+import { useRef, useState, useEffect } from "react";
 import { Link } from "react-router-dom";
 import project1 from "@/assets/project-1.png";
 import project2 from "@/assets/project-2.png";
 import project4 from "@/assets/project-4.png";
 
 const Home = () => {
+  const [isLoading, setIsLoading] = useState(true);
   const galleryRef = useRef(null);
   const isGalleryInView = useInView(galleryRef, { once: true, margin: "-50px" });
 
+  useEffect(() => {
+    // Simulate loading time
+    const timer = setTimeout(() => {
+      setIsLoading(false);
+    }, 1500);
+
+    return () => clearTimeout(timer);
+  }, []);
+
   return (
     <Layout>
+      <AnimatePresence>
+        {isLoading && (
+          <motion.div
+            initial={{ opacity: 1 }}
+            exit={{ opacity: 0 }}
+            transition={{ duration: 0.5 }}
+            className="fixed inset-0 z-50 flex items-center justify-center bg-background"
+          >
+            <div className="flex flex-col items-center gap-4">
+              {/* Spinner */}
+              <motion.div
+                className="relative w-12 h-12"
+                initial={{ opacity: 0, scale: 0.8 }}
+                animate={{ opacity: 1, scale: 1 }}
+                exit={{ opacity: 0, scale: 0.8 }}
+                transition={{ duration: 0.3 }}
+              >
+                <motion.div
+                  className="absolute inset-0 border-2 border-oak/20 rounded-full"
+                />
+                <motion.div
+                  className="absolute inset-0 border-2 border-transparent border-t-oak rounded-full"
+                  animate={{ rotate: 360 }}
+                  transition={{
+                    duration: 1,
+                    repeat: Infinity,
+                    ease: "linear",
+                  }}
+                />
+              </motion.div>
+              {/* Text */}
+              <motion.p
+                initial={{ opacity: 0, y: 10 }}
+                animate={{ opacity: 1, y: 0 }}
+                exit={{ opacity: 0 }}
+                transition={{ delay: 0.2 }}
+                className="text-label text-taupe text-sm"
+              >
+                Toronto Reno Company
+              </motion.p>
+            </div>
+          </motion.div>
+        )}
+      </AnimatePresence>
       <Hero />
       <section className="py-16 sm:py-24 md:py-32 lg:py-40 bg-card">
         <div className="container mx-auto px-4 sm:px-6 lg:px-12">
