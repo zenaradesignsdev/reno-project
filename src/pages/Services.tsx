@@ -1,0 +1,177 @@
+import Layout from "@/components/layout/Layout";
+import { motion } from "framer-motion";
+import { useInView } from "framer-motion";
+import { useRef } from "react";
+
+const services = [
+  {
+    title: "Luxury Kitchens",
+    description: "Complete kitchen transformations featuring custom cabinetry, premium appliances, and elegant finishes. We design spaces that are both beautiful and highly functional.",
+    category: "Interior",
+  },
+  {
+    title: "Bathrooms",
+    description: "Sophisticated bathroom renovations with high-end fixtures, custom millwork, and thoughtful design. Create your personal spa-like retreat.",
+    category: "Interior",
+  },
+  {
+    title: "Custom Residential",
+    description: "Complete project management for discerning homeowners. Closets, vanities, entertainment units, and more—all made to measure.",
+    category: "Interior",
+  },
+  {
+    title: "Outdoor Driveways",
+    description: "Durable and beautiful driveway solutions using premium materials. From interlocking pavers to stamped concrete, we create entrances that make a statement.",
+    category: "Exterior",
+  },
+  {
+    title: "Decks & Woodwork",
+    description: "Stunning outdoor deck transformations and custom woodwork that extend your living space. Premium materials and thoughtful design that complements your home.",
+    category: "Exterior",
+  },
+  {
+    title: "Pools",
+    description: "Luxury pool installations and renovations. From design to completion, we create stunning aquatic spaces that become the centerpiece of your backyard.",
+    category: "Exterior",
+  },
+  {
+    title: "Patios",
+    description: "Beautiful patio spaces designed for entertaining and relaxation. We create outdoor living areas that seamlessly blend with your home's architecture.",
+    category: "Exterior",
+  },
+  {
+    title: "Roofs",
+    description: "Expert roofing services using quality materials and proven techniques. We ensure your home is protected while maintaining its aesthetic appeal.",
+    category: "Exterior",
+  },
+];
+
+const ServicesPage = () => {
+  const containerRef = useRef(null);
+  const isInView = useInView(containerRef, { once: true, margin: "-100px" });
+
+  return (
+    <Layout>
+      <div className="pt-24 sm:pt-32 pb-16 bg-secondary">
+        <div className="container mx-auto px-4 sm:px-6 lg:px-12">
+          {/* Header */}
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.8 }}
+            className="max-w-3xl mx-auto text-center border-b border-oak/30 pb-12 sm:pb-16 mb-12 sm:mb-16"
+          >
+            <span className="text-label text-taupe block mb-4">What We Offer</span>
+            <h1 className="heading-display text-3xl sm:text-4xl md:text-5xl lg:text-6xl text-foreground mb-4 sm:mb-6">
+              Comprehensive Solutions
+            </h1>
+            <p className="body-refined text-base sm:text-lg text-muted-foreground">
+              From concept to completion, we deliver exceptional craftsmanship tailored to your vision. Interior and exterior renovations, all under one roof.
+            </p>
+          </motion.div>
+
+          {/* Services Grid */}
+          <div ref={containerRef} className="space-y-16 sm:space-y-20 md:space-y-24">
+            {/* Interior Services */}
+            <div>
+              <motion.div
+                initial={{ opacity: 0, y: 20 }}
+                animate={isInView ? { opacity: 1, y: 0 } : {}}
+                transition={{ duration: 0.8 }}
+                className="mb-8 sm:mb-12"
+              >
+                <span className="text-label text-oak block mb-2">Interior</span>
+                <h2 className="heading-editorial text-2xl sm:text-3xl md:text-4xl text-foreground">
+                  Inside Your Home
+                </h2>
+              </motion.div>
+              <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+                {services
+                  .filter((service) => service.category === "Interior")
+                  .map((service, index) => (
+                    <motion.div
+                      key={service.title}
+                      initial={{ opacity: 0, y: 30 }}
+                      animate={isInView ? { opacity: 1, y: 0 } : {}}
+                      transition={{ duration: 0.8, delay: index * 0.1 }}
+                      className="group p-6 sm:p-8 bg-background/50 hover:bg-background/80 border border-oak/10 hover:border-oak/30 transition-all duration-300"
+                    >
+                      <span className="text-label text-oak block mb-3 sm:mb-4">
+                        {String(index + 1).padStart(2, "0")}
+                      </span>
+                      <h3 className="heading-editorial text-xl sm:text-2xl md:text-3xl text-foreground mb-3 sm:mb-4 group-hover:text-oak transition-colors duration-300">
+                        {service.title}
+                      </h3>
+                      <p className="body-refined text-sm sm:text-base text-muted-foreground leading-relaxed">
+                        {service.description}
+                      </p>
+                    </motion.div>
+                  ))}
+              </div>
+            </div>
+
+            {/* Exterior Services */}
+            <div>
+              <motion.div
+                initial={{ opacity: 0, y: 20 }}
+                animate={isInView ? { opacity: 1, y: 0 } : {}}
+                transition={{ duration: 0.8, delay: 0.3 }}
+                className="mb-8 sm:mb-12"
+              >
+                <span className="text-label text-oak block mb-2">Exterior</span>
+                <h2 className="heading-editorial text-2xl sm:text-3xl md:text-4xl text-foreground">
+                  Outside Your Home
+                </h2>
+              </motion.div>
+              <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+                {services
+                  .filter((service) => service.category === "Exterior")
+                  .map((service, index) => (
+                    <motion.div
+                      key={service.title}
+                      initial={{ opacity: 0, y: 30 }}
+                      animate={isInView ? { opacity: 1, y: 0 } : {}}
+                      transition={{ duration: 0.8, delay: 0.4 + index * 0.1 }}
+                      className="group p-6 sm:p-8 bg-background/50 hover:bg-background/80 border border-oak/10 hover:border-oak/30 transition-all duration-300"
+                    >
+                      <span className="text-label text-oak block mb-3 sm:mb-4">
+                        {String(index + 1).padStart(2, "0")}
+                      </span>
+                      <h3 className="heading-editorial text-xl sm:text-2xl md:text-3xl text-foreground mb-3 sm:mb-4 group-hover:text-oak transition-colors duration-300">
+                        {service.title}
+                      </h3>
+                      <p className="body-refined text-sm sm:text-base text-muted-foreground leading-relaxed">
+                        {service.description}
+                      </p>
+                    </motion.div>
+                  ))}
+              </div>
+            </div>
+          </div>
+
+          {/* CTA Section */}
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            animate={isInView ? { opacity: 1, y: 0 } : {}}
+            transition={{ duration: 0.8, delay: 0.8 }}
+            className="mt-16 sm:mt-20 md:mt-24 pt-12 sm:pt-16 border-t border-oak/30 text-center"
+          >
+            <p className="body-refined text-base sm:text-lg text-muted-foreground mb-6 sm:mb-8 max-w-2xl mx-auto">
+              Ready to transform your space? Let's discuss your project and bring your vision to life.
+            </p>
+            <motion.a
+              href="/contact"
+              className="text-label text-foreground hover:text-oak transition-colors duration-300 inline-flex items-center gap-2 sm:gap-3 group text-sm sm:text-base"
+            >
+              <span className="w-6 sm:w-8 h-px bg-oak group-hover:w-10 sm:group-hover:w-12 transition-all duration-300" />
+              Get Started
+              <span className="w-6 sm:w-8 h-px bg-oak group-hover:w-10 sm:group-hover:w-12 transition-all duration-300" />
+            </motion.a>
+          </motion.div>
+        </div>
+      </div>
+    </Layout>
+  );
+};
+
+export default ServicesPage;
