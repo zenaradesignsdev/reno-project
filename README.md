@@ -55,3 +55,20 @@ This project is built with:
 ## How can I deploy this project?
 
 You can deploy this project using various hosting services like Vercel, Netlify, or any other platform that supports Vite/React applications.
+
+### Important: SPA Routing Configuration
+
+This is a Single Page Application (SPA) using React Router. To ensure all routes work correctly in production (e.g., `/services`, `/about`), you need to configure your hosting platform to serve `index.html` for all routes.
+
+**Configuration files have been included for common platforms:**
+
+- **Vercel**: `vercel.json` - Automatically handles routing
+- **Netlify**: `public/_redirects` - Automatically handles routing
+- **Apache**: `public/.htaccess` - Copy to your web root if using Apache
+- **Nginx**: `nginx.conf.example` - Use as a reference for Nginx configuration
+
+**For other platforms**, ensure your server is configured to:
+- Serve `index.html` for all routes that don't match static files
+- This allows React Router to handle client-side routing
+
+Without this configuration, direct access to routes like `/services` will result in 404 errors.
