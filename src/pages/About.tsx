@@ -3,6 +3,7 @@ import { motion } from "framer-motion";
 import { useInView } from "framer-motion";
 import { useRef } from "react";
 import ceoImage from "@/assets/ceo-david-mitchell.png";
+import { SafeImage } from "@/components/SafeImage";
 
 const AboutPage = () => {
   const heroRef = useRef(null);
@@ -74,7 +75,7 @@ const AboutPage = () => {
             <div className="grid md:grid-cols-3 gap-8 md:gap-12 items-start">
               <div className="md:col-span-1">
                 <div className="aspect-square bg-oak/10 rounded-sm mb-6 overflow-hidden">
-                  <img
+                  <SafeImage
                     src={ceoImage}
                     alt="David Mitchell, Founder & CEO"
                     className="w-full h-full object-cover"

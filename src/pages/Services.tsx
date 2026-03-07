@@ -10,6 +10,7 @@ import project5 from "@/assets/project-5.png";
 import serviceDriveway from "@/assets/service-driveway.png";
 import servicePool from "@/assets/service-pool.png";
 import serviceRoof from "@/assets/service-roof.png";
+import { SafeImage } from "@/components/SafeImage";
 
 const services = [
   {
@@ -137,7 +138,7 @@ const ServicesPage = () => {
                       className="group bg-background/50 hover:bg-background/80 border border-oak/10 hover:border-oak/30 transition-all duration-300 overflow-hidden"
                     >
                       <div className="image-reveal aspect-[4/3]">
-                        <img
+                        <SafeImage
                           src={service.image}
                           alt={service.title}
                           className="w-full h-full object-cover"
@@ -216,7 +217,7 @@ const ServicesPage = () => {
                       className="group bg-background/50 hover:bg-background/80 border border-oak/10 hover:border-oak/30 transition-all duration-300 overflow-hidden"
                     >
                       <div className="image-reveal aspect-[4/3]">
-                        <img
+                        <SafeImage
                           src={service.image}
                           alt={service.title}
                           className="w-full h-full object-cover"

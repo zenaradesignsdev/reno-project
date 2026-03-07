@@ -10,6 +10,7 @@ import { Link } from "react-router-dom";
 import project1 from "@/assets/project-1.png";
 import project2 from "@/assets/project-2.png";
 import project4 from "@/assets/project-4.png";
+import { SafeImage } from "@/components/SafeImage";
 
 const Home = () => {
   const [isLoading, setIsLoading] = useState(true);
@@ -116,7 +117,7 @@ const Home = () => {
                   transition={{ duration: 0.8, delay: 0.3 + index * 0.1 }}
                   className="image-reveal aspect-[4/3]"
                 >
-                  <img
+                  <SafeImage
                     src={project.src}
                     alt={project.alt}
                     className="w-full h-full object-cover"

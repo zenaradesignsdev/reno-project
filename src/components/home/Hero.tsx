@@ -1,16 +1,18 @@
 import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
 import heroBackground from "@/assets/hero-background.png";
+import { SafeImage } from "@/components/SafeImage";
 
 const Hero = () => {
   return (
     <section className="relative min-h-screen flex items-end pt-16 sm:pt-20 pb-12 sm:pb-16 md:pb-24">
       {/* Background Image */}
       <div className="absolute inset-0">
-        <img
+        <SafeImage
           src={heroBackground}
           alt=""
           className="w-full h-full object-cover"
+          priority
         />
         <div className="absolute inset-0 bg-gradient-to-t from-background/80 via-background/20 to-transparent" />
       </div>

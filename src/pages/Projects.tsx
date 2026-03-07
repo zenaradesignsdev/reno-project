@@ -7,6 +7,7 @@ import project2 from "@/assets/project-2.png";
 import project3 from "@/assets/project-3.png";
 import project4 from "@/assets/project-4.png";
 import project5 from "@/assets/project-5.png";
+import { SafeImage } from "@/components/SafeImage";
 
 const projects = [
   {
@@ -101,7 +102,7 @@ const Work = () => {
                     transition={{ duration: 0.8, delay: index * 0.15 + 0.2 }}
                     className={`image-reveal aspect-[4/3] ${!isEven ? "lg:col-start-2" : ""}`}
                   >
-                    <img
+                    <SafeImage
                       src={project.src}
                       alt={project.title}
                       className="w-full h-full object-cover"

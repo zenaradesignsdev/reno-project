@@ -5,6 +5,7 @@ import { Link } from "react-router-dom";
 import project1 from "@/assets/project-1.png";
 import project3 from "@/assets/project-3.png";
 import project5 from "@/assets/project-5.png";
+import { SafeImage } from "@/components/SafeImage";
 
 const services = [
   {
@@ -63,7 +64,7 @@ const Services = () => {
                 className="group"
               >
                 <div className="image-reveal aspect-[4/3] mb-4 sm:mb-6">
-                  <img
+                  <SafeImage
                     src={service.image}
                     alt={service.title}
                     className="w-full h-full object-cover"
