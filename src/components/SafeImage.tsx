@@ -19,7 +19,6 @@ export const SafeImage = ({ src, alt, className, priority = false }: ImageProps)
         src={`${src}?w=800`} // Fallback for browsers without srcset support
         alt={alt}
         loading={priority ? 'eager' : 'lazy'}
-        fetchPriority={priority ? 'high' : 'auto'}
         className={className || 'w-full h-auto'}
       />
     </picture>
